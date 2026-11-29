@@ -1,16 +1,18 @@
 # Superlurk for ChatGPT and Codex
 
-**0.3.9 — 27 November 2026:** this version synchronizes the canonical OpenAI package, its generated Codex projection and the Claude Code marketplaces at 0.3.9. It includes the 0.3.8 changes, prepared on 16 November but never published (the current Claude Code native-versus-web search guidance). It also says that a search with no results is free when it was paid for only with free credits, up to 5 a day, as the service does since 27 November 2026. It is published for manual installation from the public plugin-only repository; the existing directory drafts remain 0.3.7 and unsubmitted. Actual client acceptance is a separate gate. The current OpenAI design remains on hold; no adapter is included. The eight tools, OAuth/browser login and charging from the connected Superlurk account are unchanged.
+**26 November 2026, source only:** the shared server now has 14 tools: the eight search tools and six workflow tools (`find_workflows`, `get_workflow`, `quote_workflow`, `start_workflow`, `get_report`, `list_workflow_runs`). Only `run_search` and `start_workflow` spend credits. This source adds a workflows skill (`skills/workflows`, copied into the generated Codex projection) and pre-approves neither spending tool. Nothing is uploaded, published or installed; the server with the workflow tools is not deployed yet, and the published 0.3.9 below does not include the new skill. **27 November 2026, source only:** this source also says that a search with no results is free, up to 5 a day, and uses its quoted credits after that, the rule the service follows from the workflow release on. Both changes reach customers only in a plugin version after 0.3.9.
+
+**0.3.9 — 27 November 2026:** this version synchronizes the canonical OpenAI package, its generated Codex projection and the Claude Code marketplaces at 0.3.9. It includes the 0.3.8 changes, prepared on 16 November but never published (the current Claude Code native-versus-web search guidance), and the free empty results rule of 27 November 2026. It is published for manual installation from the public plugin-only repository; the existing directory drafts remain 0.3.7 and unsubmitted. Actual client acceptance is a separate gate. The current OpenAI design remains on hold; no adapter is included. The eight tools, OAuth/browser login and charging from the connected Superlurk account are unchanged.
 
 **Release status — 16 November 2026:** version **0.3.7** is available for manual installation from the public
 plugin-only repository at `c9c36333b430577ec9d6eb372cbe9e4ebfe3a10f`. The existing OpenAI and Claude 0.3.7
 directory drafts remain unsubmitted and unpublished. This working source and its hosted service are qualified
 separately from that public snapshot; complete retained-client acceptance is still pending.
 
-The package bundles four workflows and the existing remote OAuth MCP connection. It uses the same account,
+The package bundles five skills and the existing remote OAuth MCP connection. It uses the same account,
 catalog, balance and saved results as the website. Saved-item reading pages, supported TikTok profile source
-URLs, settled-charge reporting and bounded group status reads remain part of the release. The eight tools,
-OAuth and charging path are unchanged. The r0039 widget rollout has partial actual-host evidence; full widget
+URLs, settled-charge reporting and bounded group status reads remain part of the release. OAuth and the
+charging path are unchanged. The r0039 widget rollout has partial actual-host evidence; full widget
 and client checks and the final customer-fix source freeze remain open.
 The publisher is **Scrapegg Software Private Limited**; the product name remains **Superlurk**.
 
@@ -42,13 +44,14 @@ and its own connection flow; adding the Codex marketplace does not install it in
 | `skills/search` | Discovery, exact prices, approval, bulk and contextual follow-ups. |
 | `skills/results` | Free history and saved pages; separately quoted load-more and refresh. |
 | `skills/balance` | Credits, plan and optional connection cap. |
+| `skills/workflows` | Ready-made workflows: find, read, quote, start only after approval, and present the report with its sources. |
 | `assets/icon.png` | Existing Superlurk Dome mark, copied from the repository's existing square Claude plugin icon. |
 | `validation` | Offline checks and unchanged, hash-receipted upstream schemas. |
 
 OAuth prefers CIMD and leaves the runtime's DCR fallback available. Discovery supplies endpoints
 and scopes; no client ID, credential, token, header, environment secret, lifecycle hook or
-registered application ID is embedded. The server exposes eight tools, independently of the
-number of social networks. Its ChatGPT price/results/balance UI resources are hosted by that
+registered application ID is embedded. The server's tools are listed in `docs/integrations.md` §4, independently of the
+number of social networks. Its ChatGPT UI resources are hosted by that
 server from `integrations/chatgpt-app`; the package does not duplicate the templates.
 
 The repository marketplace is `.agents/plugins/marketplace.json`, named `superlurk-local`,
@@ -138,9 +141,8 @@ for the remaining public-release gates.
 
 ## Charging and limitations
 
-`run_search` is the sole spending tool and requires an exact quote and authorization. A valid empty
-answer is free when it was paid for only with free credits, up to 5 a day, and is otherwise
-charged; provider/input failures and reusing your own saved results are free. New plugin connections default to no daily connection cap; the usable wallet balance still
+`run_search` and `start_workflow` are the only spending tools; each requires an exact quote and authorization. A valid
+empty answer is free, up to 5 a day, and is charged after that; provider/input failures and reusing your own saved results are free. New plugin connections default to no daily connection cap; the usable wallet balance still
 limits spending. Existing connection caps remain enforced. Purchases stay on the website. The MCP
 tools cannot publish social posts, buy credits, create monitors, or invoke server exports.
 

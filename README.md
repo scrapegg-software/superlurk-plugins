@@ -2,10 +2,7 @@
 
 This repository contains the Superlurk plugin files only. No access to the private application repository is required.
 
-As of 2026-11-27, version 0.3.9 is available as a manual-install release from this public Git repository. It was
-built from the private application repository's commit `44d59f67a3ee266ebf8e68276790dfc649ee8556` with its release
-tool; [SOURCE.json](./SOURCE.json) lists the SHA-256 of every file. Version 0.3.8 was prepared but never published
-here, so 0.3.9 carries its changes too.
+Version 0.3.10 adds Chinese network searches and research workflows to the manual-install plugins. The source commit is `1a14212b6e5560a211f839eaa6f54ff7853556c5`. [File checksums](./SOURCE.json)
 
 Install from the public repository:
 
@@ -22,20 +19,13 @@ The Codex marketplace selects `plugins/codex`, the generated transport compatibi
 
 Restart Codex, then run `codex mcp login superlurk`. In Claude Code, open `/mcp`, select `plugin:superlurk:superlurk`, and choose Authenticate. Sign in to your own Superlurk account in the browser; OpenAI or Claude account sign-in is separate. Never paste tokens in chat. Use either the plugin connection or a direct MCP connection in a test session, so tools are not duplicated.
 
-What changed since 0.3.7:
+## Searches and workflows
 
-- A search with no results is free when it was paid for only with free credits (such as trial credits), up to 5 a
-  day; otherwise it uses its quoted credits. This matches the Superlurk service and its terms since 27 November 2026.
-- The Claude Code skill says that Facebook, Quora, Snapchat, Steam, Trustpilot, Twitch and Letterboxd have native
-  data and keep their web searches, and that web-search results stay titles, links and snippets.
-- The eight tools, OAuth sign-in and charging from the connected Superlurk account are unchanged. Existing versioned
-  archives are unchanged.
+Ask your assistant to list current searches for RedNote (Xiaohongshu), Douyin, Weibo, Bilibili, Zhihu, WeChat or Kuaishou. Each search describes the public records it can return and shows its credit quote before it runs.
 
-Installing 0.3.9 from this repository has not yet been checked in Codex or Claude Code. The checks recorded for 0.3.7
-(Codex CLI 0.162.1 and Claude Code 2.1.322) do not carry over to it. The last observed official OpenAI and Claude
-directory records were unsubmitted drafts that had not been approved; a newer directory submission or approval is not
-established. Native mobile/account access, live test budget, reviewer credentials and a complete walkthrough remain
-separate gates.
+Use the workflows skill to find a ready-made workflow, see its maximum cost and read a saved report. A search with an empty result is free up to five times a day. Later empty results use the quoted credits.
+
+These packages are available for manual installation. The hosted MCP endpoint also serves clients connected directly. App stores and third-party directories manage their own listings.
 
 ## License
 

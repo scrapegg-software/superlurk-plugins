@@ -27,6 +27,7 @@ COPY_MEMBERS = (
     "skills/search/SKILL.md",
     "skills/results/SKILL.md",
     "skills/balance/SKILL.md",
+    "skills/workflows/SKILL.md",
 )
 MEMBERS = (*COPY_MEMBERS, "mcp.json")
 _SPEC = importlib.util.spec_from_file_location("canonical_openai_validation", BASE / "validate.py")

@@ -1,6 +1,6 @@
 ---
 name: superlurk-search
-description: Search public posts, profiles, comments, reviews and trends on 25 networks, including TikTok, Instagram, YouTube, Reddit, X, LinkedIn, Bluesky, Facebook, Quora and Steam, through the Superlurk MCP server. Use when the person asks to find, compare, monitor or export social media content, or mentions Superlurk. Covers choosing a search, showing the credit price and getting confirmation before anything is spent, reading saved results, and exporting them to CSV.
+description: Search public posts, profiles, comments, reviews and trends on 32 networks, including TikTok, Instagram, YouTube, Reddit, X, LinkedIn, Bluesky, Facebook, Quora and Steam, through the Superlurk MCP server. Use when the person asks to find, compare, monitor or export social media content, or mentions Superlurk. Covers choosing a search, showing the credit price and getting confirmation before anything is spent, reading saved results, and exporting them to CSV.
 ---
 
 # Superlurk search
@@ -12,6 +12,8 @@ search: a title, link and snippet, without likes, views or follower counts. Face
 Steam, Trustpilot, Twitch and Letterboxd have native data (posts, pages, profiles, reviews, games, films,
 streams and more) and keep their web searches too; a search whose `returns` says web pages gives the same
 title, link and snippet. The tools come from the `superlurk` MCP server bundled with this plugin.
+For a research job that runs several searches and writes a report, such as a brand report, use the
+`superlurk-workflows` skill; `start_workflow` follows the same rule as `run_search`.
 
 The person signs in to their own Superlurk account through the browser flow in `/mcp`; Claude
 account sign-in is separate. Never ask for pasted credentials. Every Superlurk plan can connect,
@@ -24,6 +26,8 @@ email/CAPTCHA browser verification. It is a one-time trial per person, with acco
 source IP and browser eligibility checks, not an allowance per plugin or connection. Never promise
 a grant or bypass those checks. Direct pending verification to the Superlurk website, report the
 actual balance and keep purchases on the website.
+
+Search WeChat Official Accounts and articles, or open an article by link. Find RedNote image notes on the seven-day rankings or open one by link. On Douyin, find standout videos, accounts and marketplace creators. Open a Douyin or Kuaishou video and read its comments. Find Bilibili accounts and marketplace creators, Zhihu accounts, or verified organizations on Weibo. Use `find_searches` on the requested network to see the priced searches available for it.
 
 ## The one rule: price first, then ask, then run
 
@@ -58,8 +62,8 @@ and a new yes.
 
 Reading is free: `list_networks`, `find_searches`, `get_price`, `get_run`, `list_results`,
 `open_result` and `get_balance` never spend credits. Reusing the person's own saved result is free, and
-a search that fails is free. A search with no results is free when it was paid for only with free
-credits (such as trial credits), up to 5 a day; otherwise it uses its quoted credits.
+a search that fails is free. A search with no results is free, up to 5 a day; after that it uses its
+quoted credits.
 
 ## Tools
 
@@ -203,8 +207,8 @@ The Superlurk web app also exports CSV and JSON from the Results page.
 
 ### Monitoring ideas
 
-Saved monitors, when available for the person's plan, are managed in the Superlurk web app. The eight
-MCP tools do not create monitors or schedules. From Claude Code you can:
+Saved monitors, when available for the person's plan, are managed in the Superlurk web app. The MCP
+tools do not create monitors or schedules. From Claude Code you can:
 
 * Re-check a topic by finding the last result with `list_results`, pricing the same search again, and
   showing only items that are new since that result. Always price and confirm each re-run.

@@ -144,7 +144,7 @@ def validate_package(root: Path) -> dict:
         _require(48 <= width == height <= 4096, "icon must be square and 48-4096 pixels")
     onboarding = _packaged_path(root, oa["onboardingSkill"])
     _require(onboarding == root / "skills" / "setup" / "SKILL.md", "unexpected onboarding skill")
-    for name in ("setup", "search", "results", "balance"):
+    for name in ("setup", "search", "results", "balance", "workflows"):
         text = (root / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
         _require(
             text.startswith(f"---\nname: {name}\ndescription: "), f"invalid {name} frontmatter"

@@ -11,9 +11,10 @@ never ask the person to paste a token, password, cookie, client secret or API ke
 The person must sign in to their own Superlurk account in that browser flow. Signing in to
 ChatGPT or Codex is separate from signing in to Superlurk; installation alone does not connect an account.
 
-1. Check whether the Superlurk tools are available in this conversation. The eight tools are
+1. Check whether the Superlurk tools are available in this conversation. The search tools are
    `list_networks`, `find_searches`, `get_price`, `run_search`, `get_run`, `list_results`,
-   `open_result` and `get_balance`. Resolve the tool names from the client's available tools;
+   `open_result` and `get_balance`; the workflow tools are `find_workflows`, `get_workflow`,
+   `quote_workflow`, `start_workflow`, `get_report` and `list_workflow_runs`. Resolve the tool names from the client's available tools;
    namespacing differs between clients, so do not assume a hard-coded prefix.
 2. If they are unavailable, explain that the installed plugin or MCP connection must be enabled and
    authenticated in this client's plugin settings. In Codex, `/mcp` can show the connection. In
@@ -41,7 +42,7 @@ not a new allowance for each plugin or connection. Never promise a grant, automa
 credits, suggest bypassing eligibility checks or report credits that `get_balance` did not return.
 If verification is still needed, explain that the person must finish it on the Superlurk website.
 
-This setup check does not call `run_search` and spends no credits. A successful balance/discovery
+This setup check does not call `run_search` or `start_workflow` and spends no credits. A successful balance/discovery
 check proves only that this connection can authenticate and read those tools; it does not prove
 all catalog actions, search execution or rich ChatGPT cards have been tested.
 
