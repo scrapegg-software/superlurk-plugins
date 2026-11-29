@@ -55,7 +55,7 @@ and unrun outcomes visible. Never log tokens, authorization codes or raw private
 1. Strictly validate both marketplaces and the plugin on the supported CLI; run the manifest/skill contract tests.
 2. Install from an isolated local marketplace and an extracted distributable without private repository access.
    Confirm four skills, one MCP connection, the canonical server address and restart persistence.
-3. Complete actual browser OAuth with the default uncapped connection. Confirm discovery exposes the eight tools.
+3. Complete actual browser OAuth with the default uncapped connection. Confirm discovery exposes every tool in `docs/integrations.md` §4.
    Separately verify server enforcement on an existing capped connection managed in AI connection settings.
 4. In a model session, exercise natural language and all commands; quote/approve/run/poll/read, bulk partial
    failure, saved paging, quoted load-more/refresh, contextual follow-up, cache reuse, balance and CSV safety.

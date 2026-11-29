@@ -1,11 +1,15 @@
 # Superlurk for Claude Code
 
-**0.3.9 — 27 November 2026:** this version synchronizes the canonical OpenAI package, its generated Codex projection and the Claude Code marketplaces at 0.3.9. It includes the 0.3.8 changes, prepared on 16 November but never published (the current Claude Code native-versus-web search guidance). It also says that a search with no results is free when it was paid for only with free credits, up to 5 a day, as the service does since 27 November 2026. It is published for manual installation from the public plugin-only repository; the existing directory drafts remain 0.3.7 and unsubmitted. Actual client acceptance is a separate gate. The current OpenAI design remains on hold; no adapter is included. The eight tools, OAuth/browser login and charging from the connected Superlurk account are unchanged.
+**26 November 2026, source only:** the shared server now has 14 tools: the eight search tools and six workflow tools (`find_workflows`, `get_workflow`, `quote_workflow`, `start_workflow`, `get_report`, `list_workflow_runs`). Only `run_search` and `start_workflow` spend credits. This source adds a workflows skill (`superlurk-workflows`) and pre-approves neither spending tool. Nothing is uploaded, published or installed; the server with the workflow tools is not deployed yet, and the published 0.3.9 below does not include the new skill. **27 November 2026, source only:** this source also says that a search with no results is free, up to 5 a day, and uses its quoted credits after that, the rule the service follows from the workflow release on. Both changes reach customers only in a plugin version after 0.3.9.
 
-Find public posts, profiles, comments and trends across 25 networks through Superlurk's remote MCP server. Call `list_networks`
+**0.3.9 — 27 November 2026:** this version synchronizes the canonical OpenAI package, its generated Codex projection and the Claude Code marketplaces at 0.3.9. It includes the 0.3.8 changes, prepared on 16 November but never published (the current Claude Code native-versus-web search guidance), and the free empty results rule of 27 November 2026. It is published for manual installation from the public plugin-only repository; the existing directory drafts remain 0.3.7 and unsubmitted. Actual client acceptance is a separate gate. The current OpenAI design remains on hold; no adapter is included. The eight tools, OAuth/browser login and charging from the connected Superlurk account are unchanged.
+
+Find public posts, profiles, comments and trends across 32 networks through Superlurk's remote MCP server. Call `list_networks`
 for the current networks and supported searches. Web-source searches return public titles, links and snippets;
 they do not imply native engagement or profile coverage. The plugin shares your Superlurk account, credits,
 prices and saved results with the website.
+
+Search WeChat Official Accounts and articles, or open an article by link. Find RedNote image notes on the seven-day rankings or open one by link. On Douyin, find standout videos, accounts and marketplace creators. Open a Douyin or Kuaishou video and read its comments. Find Bilibili accounts and marketplace creators, Zhihu accounts, or verified organizations on Weibo.
 
 **Release status — 16 November 2026:** version **0.3.7** is available for manual installation from public Git
 main `c9c36333b430577ec9d6eb372cbe9e4ebfe3a10f`. The existing Claude and OpenAI 0.3.7 directory drafts
@@ -101,6 +105,7 @@ Use `/mcp` for authentication and the connection controls available in your Clau
 | Skill | Purpose |
 | :-- | :-- |
 | `superlurk-search` | Instructions for natural-language search, quotes, approved runs, follow-ups and CSV export |
+| `superlurk-workflows` | Instructions for ready-made workflows: find, read, quote, start only after approval, and present the report with its sources |
 | `/superlurk:search` | Find a search, show its quote and request approval before running |
 | `/superlurk:results` | List or read saved results for free |
 | `/superlurk:balance` | Read balance, plan and an optional connection cap |
@@ -117,17 +122,18 @@ Plain requests include “Compare this topic on TikTok, Reddit and X” or “Ex
 An approval covers one exact quote or an explicitly enumerated batch whose inputs, individual prices and total
 were shown. Changed inputs, prices or expired quotes require renewed approval. Bulk lookup of up to 50 values
 is one quote with one total. Saved-result reading is free; loading another provider page or refreshing is
-separately quoted. A failed item is free. A valid empty result is free when it was paid for only with free credits
-(such as trial credits), up to 5 a day; otherwise it is charged.
+separately quoted. A failed item is free. A valid empty result is free, up to 5 a day; after that it is
+charged.
 
-The skills instruct Claude to show prices and obtain approval. They do not pre-approve `run_search`.
+The skills instruct Claude to show prices and obtain approval. They do not pre-approve `run_search` or
+`start_workflow`, the two tools that spend credits.
 Actual tool permission prompts depend on your Claude Code settings; tool annotations do not enforce
 conversational approval. The server enforces ownership, quote validity, balance and any daily connection cap.
 Credits are purchased on the Superlurk website.
 
 CSV export reads the selected saved pages and writes a UTF-8 file under `superlurk-exports/`, with spreadsheet
 formulas neutralized. The assistant's file tools perform that export; it is not a separate server export tool.
-Scheduled monitors are managed on the website, not through these eight MCP tools.
+Scheduled monitors and workflow schedules are managed on the website, not through these MCP tools.
 
 ## Local fixture qualification
 
