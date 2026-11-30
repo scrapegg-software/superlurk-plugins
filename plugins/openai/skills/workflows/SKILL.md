@@ -10,6 +10,8 @@ is a ready-made research job: it runs several searches and writes a short report
 takeaways, each with its sources. Use it when the person describes a job a workflow does. For one search, use the
 search skill.
 
+For Chinese-platform research, try `find_workflows` with “Douyin trend radar”, “WeChat article monitor” or “compare Chinese and Western trends”. Read the returned brief before quoting. A cross-market comparison takes the Chinese and Western search phrases separately.
+
 ## Quote, approval and credits
 
 `start_workflow` is the only workflow tool that spends credits. Before calling it:

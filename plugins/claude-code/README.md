@@ -1,27 +1,10 @@
 # Superlurk for Claude Code
 
-**26 November 2026, source only:** the shared server now has 14 tools: the eight search tools and six workflow tools (`find_workflows`, `get_workflow`, `quote_workflow`, `start_workflow`, `get_report`, `list_workflow_runs`). Only `run_search` and `start_workflow` spend credits. This source adds a workflows skill (`superlurk-workflows`) and pre-approves neither spending tool. Nothing is uploaded, published or installed; the server with the workflow tools is not deployed yet, and the published 0.3.9 below does not include the new skill. **27 November 2026, source only:** this source also says that a search with no results is free, up to 5 a day, and uses its quoted credits after that, the rule the service follows from the workflow release on. Both changes reach customers only in a plugin version after 0.3.9.
+The source catalog covers 35 networks. Ask your assistant to list the searches currently available on the network you need. Try a WeChat article by link, a Douyin video with its comments, a Bilibili creator profile, or posts about a phrase on Weibo. Other guides cover RedNote image notes, Kuaishou videos, Zhihu questions, Toutiao articles, Xigua videos and Pipixia posts. Each search lists its inputs and shows a credit quote. [Platform guides](https://superlurk.com/platforms#chinese-platforms)
 
-**0.3.9 — 27 November 2026:** this version synchronizes the canonical OpenAI package, its generated Codex projection and the Claude Code marketplaces at 0.3.9. It includes the 0.3.8 changes, prepared on 16 November but never published (the current Claude Code native-versus-web search guidance), and the free empty results rule of 27 November 2026. It is published for manual installation from the public plugin-only repository; the existing directory drafts remain 0.3.7 and unsubmitted. Actual client acceptance is a separate gate. The current OpenAI design remains on hold; no adapter is included. The eight tools, OAuth/browser login and charging from the connected Superlurk account are unchanged.
+For a report with sources, ask the assistant to find a workflow such as Douyin video topics or WeChat article monitor. It can show which searches the workflow runs and quote the maximum cost for your brief. The hosted server has 14 tools. Only `run_search` and `start_workflow` spend credits. The website and the plugin share your Superlurk account, balance and saved results. [Workflow directory](https://superlurk.com/research-workflows)
 
-Find public posts, profiles, comments and trends across 32 networks through Superlurk's remote MCP server. Call `list_networks`
-for the current networks and supported searches. Web-source searches return public titles, links and snippets;
-they do not imply native engagement or profile coverage. The plugin shares your Superlurk account, credits,
-prices and saved results with the website.
-
-Search WeChat Official Accounts and articles, or open an article by link. Find RedNote image notes on the seven-day rankings or open one by link. On Douyin, find standout videos, accounts and marketplace creators. Open a Douyin or Kuaishou video and read its comments. Find Bilibili accounts and marketplace creators, Zhihu accounts, or verified organizations on Weibo.
-
-**Release status — 16 November 2026:** version **0.3.7** is available for manual installation from public Git
-main `c9c36333b430577ec9d6eb372cbe9e4ebfe3a10f`. The existing Claude and OpenAI 0.3.7 directory drafts
-remain unsubmitted and unpublished. This working source may differ from the public snapshot; changed package
-content still needs its own installation and client evidence.
-
-Saved-item reading pages, supported TikTok profile source URLs, settled-charge reporting and bounded group
-status reads remain part of the release. The same eight tools, OAuth and charging path remain. The r0039 widget
-rollout has partial actual-host evidence; complete widget and retained-client acceptance and the final
-customer-fix source freeze remain open. Optional MCP registration is not a universal bundle blocker.
-Local checks, real-client behavior and directory approval remain separate evidence.
-The publisher is **Scrapegg Software Private Limited**; **Superlurk** remains the product/plugin name.
+The manual-install packages are published by Scrapegg Software Private Limited. The public repository records the version, source commit and file checksums of the package available to install. [Public plugin distribution](https://github.com/scrapegg-software/superlurk-plugins)
 
 ## Install
 
@@ -51,15 +34,7 @@ For one session: `claude --plugin-dir ./integrations/claude-code-plugin`.
 Restart Claude Code or use `/reload-plugins` after installation. Check `claude plugin list` and
 `claude plugin details superlurk@superlurk` for the installed version, skills and MCP server.
 
-Release archives contain an integration-only marketplace. After extracting one, follow its included install
-instructions and add the extracted marketplace folder. Its contents do not require access to the application
-repository. Version 0.3.7 manual distribution is available at the public repository below; official directory
-submission, approval and publication remain pending.
-
-The dedicated [plugin-only distribution repository](https://github.com/scrapegg-software/superlurk-plugins)
-is separate from the private application repository. It is public and supplies the 0.3.7 manual-install candidate;
-that availability does not establish an official directory listing or full retained-client acceptance. To use
-its reviewed marketplace:
+For a release archive, follow its included installation instructions. For a public Git installation, add the Superlurk release marketplace and install the plugin from it.
 
 ```bash
 claude plugin marketplace add scrapegg-software/superlurk-plugins

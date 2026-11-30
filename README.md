@@ -2,7 +2,7 @@
 
 This repository contains the Superlurk plugin files only. No access to the private application repository is required.
 
-Version 0.3.10 adds Chinese network searches and research workflows to the manual-install plugins. The source commit is `1a14212b6e5560a211f839eaa6f54ff7853556c5`. [File checksums](./SOURCE.json)
+Version 0.3.11 adds public search and workflow support for ten Chinese platforms. The source commit is `0f49c0ab8710fb821952f7f71ffbadeba16947f9`. [File checksums](./SOURCE.json)
 
 Install from the public repository:
 
@@ -21,7 +21,7 @@ Restart Codex, then run `codex mcp login superlurk`. In Claude Code, open `/mcp`
 
 ## Searches and workflows
 
-Ask your assistant to list current searches for RedNote (Xiaohongshu), Douyin, Weibo, Bilibili, Zhihu, WeChat or Kuaishou. Each search describes the public records it can return and shows its credit quote before it runs.
+Ask your assistant to list current searches for RedNote (Xiaohongshu), Douyin, Weibo, Bilibili, Zhihu, WeChat, Kuaishou, Toutiao, Xigua or Pipixia. Each search describes the public records it can return and shows its credit quote before it runs.
 
 Use the workflows skill to find a ready-made workflow, see its maximum cost and read a saved report. A search with an empty result is free up to five times a day. Later empty results use the quoted credits.
 

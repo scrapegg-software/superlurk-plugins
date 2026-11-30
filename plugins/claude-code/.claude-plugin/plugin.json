@@ -1,7 +1,7 @@
 {
   "name": "superlurk",
-  "version": "0.3.10",
-  "description": "Search public posts, profiles, comments and trends across 32 networks through Superlurk. Includes instructions to show credit quotes, obtain approval, read saved results and export CSV from Claude Code.",
+  "version": "0.3.11",
+  "description": "Search public posts, profiles, comments and trends across 35 networks through Superlurk. Includes instructions to show credit quotes, obtain approval, read saved results and export CSV from Claude Code.",
   "author": {
     "name": "Scrapegg Software Private Limited",
     "email": "support@superlurk.com",

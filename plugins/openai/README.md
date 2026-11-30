@@ -1,28 +1,14 @@
 # Superlurk for ChatGPT and Codex
 
-**26 November 2026, source only:** the shared server now has 14 tools: the eight search tools and six workflow tools (`find_workflows`, `get_workflow`, `quote_workflow`, `start_workflow`, `get_report`, `list_workflow_runs`). Only `run_search` and `start_workflow` spend credits. This source adds a workflows skill (`skills/workflows`, copied into the generated Codex projection) and pre-approves neither spending tool. Nothing is uploaded, published or installed; the server with the workflow tools is not deployed yet, and the published 0.3.9 below does not include the new skill. **27 November 2026, source only:** this source also says that a search with no results is free, up to 5 a day, and uses its quoted credits after that, the rule the service follows from the workflow release on. Both changes reach customers only in a plugin version after 0.3.9.
+Ask your assistant to list the searches currently available on the network you need. Try a WeChat article by link, a Douyin video with its comments, a Bilibili creator profile, or posts about a phrase on Weibo. Other guides cover RedNote image notes, Kuaishou videos, Zhihu questions, Toutiao articles, Xigua videos and Pipixia posts. Each search lists its inputs and shows a credit quote. [Platform guides](https://superlurk.com/platforms#chinese-platforms)
 
-**0.3.9 — 27 November 2026:** this version synchronizes the canonical OpenAI package, its generated Codex projection and the Claude Code marketplaces at 0.3.9. It includes the 0.3.8 changes, prepared on 16 November but never published (the current Claude Code native-versus-web search guidance), and the free empty results rule of 27 November 2026. It is published for manual installation from the public plugin-only repository; the existing directory drafts remain 0.3.7 and unsubmitted. Actual client acceptance is a separate gate. The current OpenAI design remains on hold; no adapter is included. The eight tools, OAuth/browser login and charging from the connected Superlurk account are unchanged.
+For a report with sources, ask the assistant to find a workflow such as Douyin video topics or WeChat article monitor. It can show which searches the workflow runs and quote the maximum cost for your brief. The hosted server has 14 tools. Only `run_search` and `start_workflow` spend credits. The website and the plugin share your Superlurk account, balance and saved results. [Workflow directory](https://superlurk.com/research-workflows)
 
-**Release status — 16 November 2026:** version **0.3.7** is available for manual installation from the public
-plugin-only repository at `c9c36333b430577ec9d6eb372cbe9e4ebfe3a10f`. The existing OpenAI and Claude 0.3.7
-directory drafts remain unsubmitted and unpublished. This working source and its hosted service are qualified
-separately from that public snapshot; complete retained-client acceptance is still pending.
-
-The package bundles five skills and the existing remote OAuth MCP connection. It uses the same account,
-catalog, balance and saved results as the website. Saved-item reading pages, supported TikTok profile source
-URLs, settled-charge reporting and bounded group status reads remain part of the release. OAuth and the
-charging path are unchanged. The r0039 widget rollout has partial actual-host evidence; full widget
-and client checks and the final customer-fix source freeze remain open.
-The publisher is **Scrapegg Software Private Limited**; the product name remains **Superlurk**.
+The manual-install packages are published by Scrapegg Software Private Limited. The public repository records the version, source commit and file checksums of the package available to install. [Public plugin distribution](https://github.com/scrapegg-software/superlurk-plugins)
 
 ## Plugin-only distribution
 
-The dedicated distribution repository is [scrapegg-software/superlurk-plugins](https://github.com/scrapegg-software/superlurk-plugins).
-Its reviewed public main `c9c36333b430577ec9d6eb372cbe9e4ebfe3a10f` provides the 0.3.7 manual-install
-candidate separately from the private application repository. The following commands install that public Git
-snapshot. Git availability does not establish directory approval. The company OpenAI draft is 0.3.7, not
-submitted or published; final reviewer access, video, scan and policy decisions remain pending:
+To install Superlurk in Codex, add the public marketplace and sign in to the hosted server.
 
 ```bash
 codex plugin marketplace add scrapegg-software/superlurk-plugins --json

@@ -11,7 +11,7 @@ query operators. Each network has its own inputs and capabilities.
 
 For a Chinese network, find it with `list_networks`, then use `find_searches` to check which public
 records it supports. RedNote also goes by Xiaohongshu. Keep Douyin and TikTok separate when
-choosing a source. Report the metrics and links that the selected search returns.
+choosing a source. Xigua Video, Toutiao and Pipixia have separate catalogs. Report only the metrics the selected search returns. Cite the public link on each result when one is supplied. Keep a board position distinct from an engagement count.
 
 ## Price, approval and credits
 

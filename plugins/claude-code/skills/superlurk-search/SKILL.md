@@ -1,6 +1,6 @@
 ---
 name: superlurk-search
-description: Search public posts, profiles, comments, reviews and trends on 32 networks, including TikTok, Instagram, YouTube, Reddit, X, LinkedIn, Bluesky, Facebook, Quora and Steam, through the Superlurk MCP server. Use when the person asks to find, compare, monitor or export social media content, or mentions Superlurk. Covers choosing a search, showing the credit price and getting confirmation before anything is spent, reading saved results, and exporting them to CSV.
+description: Search public posts, profiles, comments, reviews and trends on 35 networks, including TikTok, Instagram, YouTube, Reddit, X, LinkedIn, Bluesky, Facebook, Quora and Steam, through the Superlurk MCP server. Use when the person asks to find, compare, monitor or export social media content, or mentions Superlurk. Covers choosing a search, showing the credit price and getting confirmation before anything is spent, reading saved results, and exporting them to CSV.
 ---
 
 # Superlurk search
@@ -27,7 +27,7 @@ source IP and browser eligibility checks, not an allowance per plugin or connect
 a grant or bypass those checks. Direct pending verification to the Superlurk website, report the
 actual balance and keep purchases on the website.
 
-Search WeChat Official Accounts and articles, or open an article by link. Find RedNote image notes on the seven-day rankings or open one by link. On Douyin, find standout videos, accounts and marketplace creators. Open a Douyin or Kuaishou video and read its comments. Find Bilibili accounts and marketplace creators, Zhihu accounts, or verified organizations on Weibo. Use `find_searches` on the requested network to see the priced searches available for it.
+Search WeChat Official Accounts and articles, or open an article by link. Find RedNote image notes on the seven-day rankings or open one by link. On Douyin, find standout videos, accounts and marketplace creators. Open a Douyin or Kuaishou video and read its comments. Find Bilibili accounts and marketplace creators or verified organizations on Weibo. Zhihu account search works intermittently. Check availability before opening a public profile, question, answer or column article. Recent checks of question, answer and article links failed. For Xigua and Pipixia, search public videos or posts by phrase. A Toutiao article lookup starts from a public article link. Use `find_searches` on the requested network for its available searches, supported fields and prices.
 
 ## The one rule: price first, then ask, then run
 

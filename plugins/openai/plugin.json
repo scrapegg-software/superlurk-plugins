@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "superlurk",
-  "version": "0.3.10",
+  "version": "0.3.11",
   "description": "Research public social posts, accounts, comments and trends with Superlurk. Discover searches, review a quote, and browse your saved results.",
   "author": {
     "name": "Scrapegg Software Private Limited",

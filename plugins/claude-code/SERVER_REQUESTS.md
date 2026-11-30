@@ -10,7 +10,7 @@ and whole links reachable, restore supported TikTok profile source URLs, report 
 and bound group status polling across mixed terminal outcomes, rate limits and page lifecycle changes.
 The r0039 widget rollout has partial actual-host evidence. Complete widget and retained-client qualification,
 the later customer-fix source freeze and its final archives and rollout remain open.
-The current source catalog covers 32 networks; release tests check that count against the registry.
+The current source catalog covers 35 networks; release tests check that count against the registry.
 The source and nested marketplaces now agree with plugin.json. Earlier server requests and November 6
 fixture observations remain available in Git history; their completion does not qualify a current release.
 

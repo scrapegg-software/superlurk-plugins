@@ -10,6 +10,8 @@ and up to 8 takeaways, each with its sources. Use it when the person describes a
 brand report on Nike" or "compare these three competitors". For one search, use the `superlurk-search` skill.
 The tools come from the `superlurk` MCP server bundled with this plugin.
 
+For Chinese-platform research, try `find_workflows` with “Douyin trend radar”, “WeChat article monitor” or “compare Chinese and Western trends”. Read the returned brief before quoting. A cross-market comparison takes the Chinese and Western search phrases separately.
+
 ## The one rule: quote first, then ask, then start
 
 `start_workflow` spends the person's credits. Never call it until all three are true:
